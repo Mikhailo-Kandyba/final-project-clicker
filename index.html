@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Клікер зі звуком</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="box">
+            <h2 style="margin:6px 0 0;">Клікер</h2>
+            <p style="margin:6px 0 12px;color:#cfcfcf;">Натискай швидко за 10 секунд</p>
+            <div class="row">
+                <div>Час: <span id="time" class="big">10</span>s</div>
+                <div>Очки: <span id="score" class="big">0</span></div>
+            </div>
+            <div class="arena">
+                <div id="float" class="float">+1</div>
+                <button id="clickBtn" disabled>КЛІК!</button>
+            </div>
+            <button id="startBtn">Старт</button>
+            <div class="bottom">
+                <label>
+                    <input id="sound" type="checkbox" checked>
+                    <span>Звук</span>
+                </label>
+                <span style="opacity:.85;">Space = клік</span>
+            </div>
+            <p id="msg">Натисни “Старт”.</p>
+        </div>
+    <script src="script.js"></script>
+    </body>
+</html>
